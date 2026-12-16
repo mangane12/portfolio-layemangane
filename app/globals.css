@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #973319;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #B84A2E;
+  --color-light-on-primary-container: #FFECE8;
+  --color-light-secondary: #2D6953;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #B1F0D4;
+  --color-light-on-secondary-container: #336F59;
+  --color-light-tertiary: #005E6E;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #00788D;
+  --color-light-on-tertiary-container: #D8F6FF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FBF9F6;
+  --color-light-on-background: #1B1C1A;
+  --color-light-surface: #FBF9F6;
+  --color-light-surface-dim: #DBDAD7;
+  --color-light-surface-bright: #FBF9F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F5F3F0;
+  --color-light-surface-container: #EFEEEB;
+  --color-light-surface-container-high: #EAE8E5;
+  --color-light-surface-container-highest: #E4E2DF;
+  --color-light-on-surface: #1B1C1A;
+  --color-light-surface-variant: #FBDCD4;
+  --color-light-on-surface-variant: #57423D;
+  --color-light-outline: #8B716B;
+  --color-light-outline-variant: #DEC0B9;
+  --color-light-inverse-surface: #30312F;
+  --color-light-inverse-on-surface: #F2F0ED;
+  --color-light-inverse-primary: #FFB4A2;
+
+  --font-display: var(--font-bricolage), "Bricolage Grotesque", sans-serif;
+  --font-headline: var(--font-bricolage), "Bricolage Grotesque", sans-serif;
+  --font-title: var(--font-bricolage), "Bricolage Grotesque", sans-serif;
+  --font-body: var(--font-work-sans), "Work Sans", sans-serif;
+  --font-label: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #FBF9F6;
+  color: #1B1C1A;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
